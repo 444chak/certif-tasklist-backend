@@ -125,7 +125,7 @@ dist
 
 # Prisma
 # Uncomment the line below if you don't want to commit your SQLite database file
-# *.db
+*.db
 # *.db-journal
 
 # Build folder
