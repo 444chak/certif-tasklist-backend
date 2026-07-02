@@ -13,7 +13,7 @@ pipeline {
 
   environment {
     NODE_ENV = 'test'
-    IMAGE_NAME = 'tasklist-backend'
+    IMAGE_NAME = 'certif-tasklist-backend'
     DOCKERHUB_CREDENTIALS_ID = '444chak-dockerhub-password'
     SONAR_CREDENTIALS_ID = '444chak-sonar-token'
     SONARQUBE_INSTALLATION = 'SonarQube'
