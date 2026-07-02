@@ -132,3 +132,4 @@ dist
 dist/
 
 .scannerwork/
+prisma/test.db
